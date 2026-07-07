@@ -1,7 +1,7 @@
 import { dashboardPayloadSchema, type DashboardGroup, type DashboardPayload, type DashboardSource } from "@probe-hub/shared"
 import { Hono } from "hono"
-import type { AppDatabase } from "../db/client"
-import { listDashboardGroupsFromDatabase, listDashboardSourcesFromDatabase } from "../services/dashboard-service"
+import type { AppDatabase } from "../db/client.js"
+import { listDashboardGroupsFromDatabase, listDashboardSourcesFromDatabase } from "../services/dashboard-service.js"
 
 export interface DashboardBuildInput {
   groups: DashboardGroup[]

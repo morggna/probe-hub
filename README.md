@@ -1,19 +1,17 @@
 # Probe Hub
 
-Probe Hub is a configurable dashboard hub for viewing multiple probe panels in one place. It is designed to aggregate Beszel, DStatus, and future monitoring panels through adapters instead of hardcoded integrations.
+Probe Hub is a configurable dashboard hub for viewing multiple probe panels in one place. It aggregates Beszel, DStatus, and future monitoring panels through adapters instead of hardcoded integrations.
 
-The project is in the design and implementation-planning stage.
+## Features
 
-## Planned Features
-
-- Admin-managed data sources.
-- Built-in Beszel adapter.
-- Built-in DStatus adapter.
-- Generic JSON adapter with field mapping.
-- Grouped dashboard with compact status cards.
-- SQLite persistence.
-- Docker Compose deployment.
-- Reverse-proxy-friendly HTTPS deployment examples.
+- Admin-managed data sources
+- Built-in Beszel adapter
+- Built-in DStatus adapter
+- Generic JSON adapter with field mapping
+- Grouped dashboard with compact status cards
+- SQLite persistence
+- Docker Compose deployment
+- Reverse-proxy-friendly HTTPS deployment
 
 ## HTTPS And Reverse Proxies
 
@@ -26,6 +24,51 @@ The app will support:
 - secure cookies behind HTTPS
 - `X-Forwarded-*` headers
 - `/healthz` for health checks
+
+See [Reverse Proxy Deployment](docs/deployment/reverse-proxy.md).
+
+## Quick Start
+
+```bash
+cp .env.example .env
+docker compose up -d --build
+```
+
+Open `http://localhost:8787`.
+
+Default first-boot admin values come from:
+
+```bash
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=change-me-on-first-login
+```
+
+Change these before first deployment.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Run checks:
+
+```bash
+npm run typecheck
+npm run test
+npm run build
+```
+
+## Adapters
+
+Current adapters:
+
+- `beszel`: reads Beszel's PocketBase-backed API.
+- `dstatus`: reads DStatus node status endpoints.
+- `generic-json`: maps arbitrary JSON APIs into Probe Hub nodes.
+
+See [Generic JSON Adapter](docs/adapters/generic-json.md).
 
 ## Design
 

@@ -1,7 +1,7 @@
 import { z } from "zod"
 import { Hono } from "hono"
-import type { AppDatabase } from "../db/client"
-import { createGroup, deleteGroup, listGroups, updateGroup } from "../services/group-service"
+import type { AppDatabase } from "../db/client.js"
+import { createGroup, deleteGroup, listGroups, updateGroup } from "../services/group-service.js"
 
 const groupInputSchema = z.object({
   name: z.string().min(1),

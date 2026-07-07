@@ -1,4 +1,4 @@
-import type { ProbeAdapter } from "./contract"
+import type { ProbeAdapter } from "./contract.js"
 
 const adapters = new Map<string, ProbeAdapter>()
 

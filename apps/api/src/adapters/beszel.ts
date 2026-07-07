@@ -1,6 +1,6 @@
 import { normalizedSnapshotSchema } from "@probe-hub/shared"
 import { z } from "zod"
-import type { ProbeAdapter } from "./contract"
+import type { ProbeAdapter } from "./contract.js"
 
 export const beszelSettingsSchema = z.object({
   email: z.string().email(),

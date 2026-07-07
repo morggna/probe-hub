@@ -1,9 +1,9 @@
 import { nanoid } from "nanoid"
 import { normalizedSnapshotSchema } from "@probe-hub/shared"
-import type { AppDatabase } from "../db/client"
-import { getDatabase } from "../db/client"
-import { getAdapter } from "../adapters/registry"
-import { decryptSourceSecrets, getSourceRow } from "./source-service"
+import type { AppDatabase } from "../db/client.js"
+import { getDatabase } from "../db/client.js"
+import { getAdapter } from "../adapters/registry.js"
+import { decryptSourceSecrets, getSourceRow } from "./source-service.js"
 
 export async function refreshSource(database: AppDatabase, sourceId: string) {
   const start = Date.now()

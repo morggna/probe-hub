@@ -1,9 +1,9 @@
 import { z } from "zod"
 import { Hono } from "hono"
-import { getAdapter } from "../adapters/registry"
-import type { AppDatabase } from "../db/client"
-import { createSource, deleteSource, getSourceRow, listSources, updateSource } from "../services/source-service"
-import { refreshSource } from "../services/sync-service"
+import { getAdapter } from "../adapters/registry.js"
+import type { AppDatabase } from "../db/client.js"
+import { createSource, deleteSource, getSourceRow, listSources, updateSource } from "../services/source-service.js"
+import { refreshSource } from "../services/sync-service.js"
 
 const sourceInputSchema = z.object({
   name: z.string().min(1),

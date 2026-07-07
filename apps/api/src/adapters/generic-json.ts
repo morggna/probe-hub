@@ -1,6 +1,6 @@
 import { normalizedSnapshotSchema, type NormalizedNodeStatus } from "@probe-hub/shared"
 import { z } from "zod"
-import type { ProbeAdapter } from "./contract"
+import type { ProbeAdapter } from "./contract.js"
 
 const fieldMapSchema = z.object({
   id: z.string(),

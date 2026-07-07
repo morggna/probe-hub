@@ -1,0 +1,9 @@
+node_modules
+dist
+apps/*/dist
+packages/*/dist
+data
+.env
+.git
+.DS_Store
+coverage

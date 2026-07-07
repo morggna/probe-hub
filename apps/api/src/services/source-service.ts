@@ -1,6 +1,6 @@
 import { nanoid } from "nanoid"
-import type { AppDatabase } from "../db/client"
-import type { SourceRow } from "../db/schema"
+import type { AppDatabase } from "../db/client.js"
+import type { SourceRow } from "../db/schema.js"
 
 export interface CreateSourceInput {
   name: string

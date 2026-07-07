@@ -1,7 +1,7 @@
 import { nanoid } from "nanoid"
 import type { DashboardGroup } from "@probe-hub/shared"
-import type { AppDatabase } from "../db/client"
-import type { GroupRow } from "../db/schema"
+import type { AppDatabase } from "../db/client.js"
+import type { GroupRow } from "../db/schema.js"
 
 function rowToGroup(row: GroupRow): DashboardGroup {
   return {

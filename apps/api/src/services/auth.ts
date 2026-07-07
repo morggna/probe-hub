@@ -2,7 +2,7 @@ import { pbkdf2Sync, randomBytes, timingSafeEqual } from "node:crypto"
 import { deleteCookie, getCookie, setCookie } from "hono/cookie"
 import { nanoid } from "nanoid"
 import type { Context, MiddlewareHandler } from "hono"
-import type { AppDatabase } from "../db/client"
+import type { AppDatabase } from "../db/client.js"
 
 const SESSION_COOKIE = "probe_hub_session"
 

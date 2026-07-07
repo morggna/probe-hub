@@ -1,6 +1,6 @@
 import type { DashboardGroup, DashboardSource, NormalizedNode, NormalizedSourceStatus } from "@probe-hub/shared"
-import type { AppDatabase } from "../db/client"
-import type { GroupRow, SnapshotRow, SourceRow } from "../db/schema"
+import type { AppDatabase } from "../db/client.js"
+import type { GroupRow, SnapshotRow, SourceRow } from "../db/schema.js"
 
 let memoryGroups: DashboardGroup[] = [
   {

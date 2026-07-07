@@ -1,7 +1,7 @@
 import Database from "better-sqlite3"
 import { mkdirSync } from "node:fs"
 import { dirname, resolve } from "node:path"
-import { createSecretBox } from "../services/crypto"
+import { createSecretBox } from "../services/crypto.js"
 
 export interface AppDatabaseOptions {
   databaseUrl?: string

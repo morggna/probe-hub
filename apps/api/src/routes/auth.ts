@@ -1,7 +1,7 @@
 import { z } from "zod"
 import { Hono } from "hono"
-import { clearSessionCookie, getSessionUser, login, readSessionCookie, setSessionCookie } from "../services/auth"
-import type { AppDatabase } from "../db/client"
+import { clearSessionCookie, getSessionUser, login, readSessionCookie, setSessionCookie } from "../services/auth.js"
+import type { AppDatabase } from "../db/client.js"
 
 const loginSchema = z.object({
   email: z.string().email(),
