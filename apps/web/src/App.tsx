@@ -29,20 +29,25 @@ export function App() {
     <div className="app">
       <header className="topbar">
         <button className="brand" type="button" onClick={() => setPage("dashboard")}>
-          <Activity size={21} />
-          <span>Probe Hub</span>
+          <span className="brand-kicker">HOME</span>
+          <span className="brand-name">ProbeHub</span>
         </button>
         <nav className="nav">
           <button className={page === "dashboard" ? "active" : ""} type="button" onClick={() => setPage("dashboard")}>
             <LayoutDashboard size={17} />
-            <span>Dashboard</span>
+            <span>Home</span>
           </button>
           <button className={page === "sources" ? "active" : ""} type="button" onClick={() => setPage(user ? "sources" : "login")}>
             <Database size={17} />
             <span>Sources</span>
           </button>
+          <button type="button" onClick={() => setPage("dashboard")}>
+            <Activity size={17} />
+            <span>Service</span>
+          </button>
         </nav>
         <div className="actions">
+          <div className="top-status"><span className="tiny-dot" /> Static</div>
           <button className="icon-button" type="button" aria-label="Refresh" title="Refresh" onClick={() => setRefreshKey((key) => key + 1)}>
             <RefreshCw size={17} />
           </button>
