@@ -1,0 +1,20 @@
+{
+  "name": "probe-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @probe-hub/api & npm run dev -w @probe-hub/web",
+    "build": "npm run build -w @probe-hub/shared && npm run build -w @probe-hub/api && npm run build -w @probe-hub/web",
+    "test": "npm run test -w @probe-hub/shared && npm run test -w @probe-hub/api",
+    "typecheck": "npm run typecheck -w @probe-hub/shared && npm run typecheck -w @probe-hub/api && npm run typecheck -w @probe-hub/web"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
